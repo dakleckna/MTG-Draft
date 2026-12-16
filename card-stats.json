@@ -23808,172 +23808,172 @@
     "https://draftsim.com/mtg-trk-limited-set-review/": {
       "source": "Untapped.gg",
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/star-trek/card-data",
-      "updatedAt": "2026-12-15T14:24:09.604Z",
-      "sourceModifiedAt": "Tue, 15 Dec 2026 12:20:32 GMT",
+      "updatedAt": "2026-12-16T08:48:54.999Z",
+      "sourceModifiedAt": "Wed, 16 Dec 2026 07:03:51 GMT",
       "metric": "included win rate (main deck or sideboard)",
       "archetypes": [
         {
           "id": 12,
           "name": "Rakdos",
-          "games": 65606,
+          "games": 66445,
           "topCards": [
             {
               "name": "Planetary Bombardment",
-              "games": 35590,
-              "wins": 19937,
-              "winRate": 56.018544534981736,
+              "games": 36075,
+              "wins": 20213,
+              "winRate": 56.03049203049203,
               "image": "https://cards.scryfall.io/normal/front/4/d/4d9c39ce-f598-48d1-afa0-22f9513f1483.jpg?1793013596",
               "url": "https://scryfall.com/card/trk/162/planetary-bombardment?utm_source=api"
             },
             {
               "name": "Boarding Action",
-              "games": 35477,
-              "wins": 19896,
-              "winRate": 56.08140485384897,
+              "games": 35868,
+              "wins": 20105,
+              "winRate": 56.052748968439836,
               "image": "https://cards.scryfall.io/normal/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg?1793361310",
               "url": "https://scryfall.com/card/trk/139/boarding-action?utm_source=api"
             },
             {
               "name": "Dahar Master",
-              "games": 35331,
-              "wins": 19831,
-              "winRate": 56.12917834196598,
+              "games": 35750,
+              "wins": 20049,
+              "winRate": 56.08111888111888,
               "image": "https://cards.scryfall.io/normal/front/1/1/1122fe1c-97f7-409d-ad37-0fed46f9f963.jpg?1793361323",
               "url": "https://scryfall.com/card/trk/146/dahar-master?utm_source=api"
             },
             {
               "name": "Fugitive Listener",
-              "games": 35189,
-              "wins": 19594,
-              "winRate": 55.68217340646225,
+              "games": 35652,
+              "wins": 19857,
+              "winRate": 55.69673510602491,
               "image": "https://cards.scryfall.io/normal/front/b/d/bd04c738-b4e3-481e-9a68-d257524bf40e.jpg?1793361283",
               "url": "https://scryfall.com/card/trk/107/fugitive-listener?utm_source=api"
             },
             {
               "name": "Battle-Scarred Survivalist",
-              "games": 34102,
-              "wins": 18974,
-              "winRate": 55.63896545657146,
+              "games": 34563,
+              "wins": 19228,
+              "winRate": 55.63174492954894,
               "image": "https://cards.scryfall.io/normal/front/c/5/c567253e-a2ee-45de-b3c6-3aeafbf8237b.jpg?1785981454",
               "url": "https://scryfall.com/card/trk/95/battle-scarred-survivalist?utm_source=api"
             },
             {
               "name": "Savvy Profiteer",
-              "games": 33574,
-              "wins": 18388,
-              "winRate": 54.76857091797224,
+              "games": 34000,
+              "wins": 18609,
+              "winRate": 54.73235294117647,
               "image": "https://cards.scryfall.io/normal/front/8/2/8256376f-011f-4cc8-9be4-47f5121ca75e.jpg?1793359515",
               "url": "https://scryfall.com/card/trk/171/savvy-profiteer?utm_source=api"
             },
             {
               "name": "Plasma Cascade",
-              "games": 33377,
-              "wins": 18916,
-              "winRate": 56.67375737783504,
+              "games": 33793,
+              "wins": 19150,
+              "winRate": 56.66854082206374,
               "image": "https://cards.scryfall.io/normal/front/3/c/3c786a2f-3de4-4b24-a3a0-15b1f2a07324.jpg?1785981557",
               "url": "https://scryfall.com/card/trk/164/plasma-cascade?utm_source=api"
             },
             {
               "name": "Cha'DIch Investigator",
-              "games": 32282,
-              "wins": 17974,
-              "winRate": 55.67808685955021,
+              "games": 32705,
+              "wins": 18211,
+              "winRate": 55.68261733679866,
               "image": "https://cards.scryfall.io/normal/front/1/6/16281200-4660-4871-afd2-d4720e6a3197.jpg?1785981461",
               "url": "https://scryfall.com/card/trk/97/chadich-investigator?utm_source=api"
             },
             {
               "name": "Tenacious Drone",
-              "games": 32067,
-              "wins": 17743,
-              "winRate": 55.331025665013875,
+              "games": 32503,
+              "wins": 17984,
+              "winRate": 55.33027720518106,
               "image": "https://cards.scryfall.io/normal/front/2/0/206ae042-09af-4fc1-8441-69cecdd087de.jpg?1793359485",
               "url": "https://scryfall.com/card/trk/133/tenacious-drone?utm_source=api"
             },
             {
               "name": "Eject the Warp Core",
-              "games": 31016,
-              "wins": 17200,
-              "winRate": 55.45524890379159,
+              "games": 31370,
+              "wins": 17397,
+              "winRate": 55.45744341727765,
               "image": "https://cards.scryfall.io/normal/front/0/4/04a479be-8093-4775-a5d9-8b0e1683bf12.jpg?1785981475",
               "url": "https://scryfall.com/card/trk/105/eject-the-warp-core?utm_source=api"
             },
             {
               "name": "L'Rell, Fierce Visionary",
-              "games": 30235,
-              "wins": 17147,
-              "winRate": 56.712419381511495,
+              "games": 30576,
+              "wins": 17338,
+              "winRate": 56.70460491889063,
               "image": "https://cards.scryfall.io/normal/front/7/b/7b06bbb9-7c6d-4889-b55a-1de77c27fd18.jpg?1792508377",
               "url": "https://scryfall.com/card/trk/247/lrell-fierce-visionary?utm_source=api"
             },
             {
               "name": "Cantankerous Captain",
-              "games": 28483,
-              "wins": 16299,
-              "winRate": 57.22360706386265,
+              "games": 28893,
+              "wins": 16528,
+              "winRate": 57.20416709929741,
               "image": "https://cards.scryfall.io/normal/front/2/c/2c053ec5-d1ea-4526-8a0d-e4dfafb8ecdf.jpg?1786005671",
               "url": "https://scryfall.com/card/trk/141/cantankerous-captain?utm_source=api"
             },
             {
               "name": "He's Dead, Jim",
-              "games": 28381,
-              "wins": 15851,
-              "winRate": 55.85074521687044,
+              "games": 28711,
+              "wins": 16035,
+              "winRate": 55.84967434084497,
               "image": "https://cards.scryfall.io/normal/front/2/c/2c309b0d-94b4-405e-be6c-18b407323e51.jpg?1785981492",
               "url": "https://scryfall.com/card/trk/114/hes-dead-jim?utm_source=api"
             },
             {
               "name": "Relentless Drednok",
-              "games": 25601,
-              "wins": 14003,
-              "winRate": 54.697082145228705,
+              "games": 25917,
+              "wins": 14173,
+              "winRate": 54.68611336188602,
               "image": "https://cards.scryfall.io/normal/front/c/e/ce538db8-373d-4554-821e-cd96e795e37a.jpg?1786005690",
               "url": "https://scryfall.com/card/trk/124/relentless-drednok?utm_source=api"
             },
             {
               "name": "Qo'noS",
-              "games": 25538,
-              "wins": 14018,
-              "winRate": 54.890751037669354,
+              "games": 25887,
+              "wins": 14214,
+              "winRate": 54.90786881446286,
               "image": "https://cards.scryfall.io/normal/front/f/1/f1558d93-8a8a-45e0-bcdc-e6cd42f716dc.jpg?1792632963",
               "url": "https://scryfall.com/card/trk/291/qonos?utm_source=api"
             },
             {
               "name": "Pattern Buffer Preservation",
-              "games": 25102,
-              "wins": 13776,
-              "winRate": 54.88008923591746,
+              "games": 25446,
+              "wins": 13962,
+              "winRate": 54.86913463805706,
               "image": "https://cards.scryfall.io/normal/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg?1793361304",
               "url": "https://scryfall.com/card/trk/123/pattern-buffer-preservation?utm_source=api"
             },
             {
               "name": "Automated Warfare System",
-              "games": 24702,
-              "wins": 13193,
-              "winRate": 53.40863088009068,
+              "games": 25028,
+              "wins": 13373,
+              "winRate": 53.43215598529647,
               "image": "https://cards.scryfall.io/normal/front/3/d/3deae89b-b207-487b-9e82-1fa7fcd7854b.jpg?1785981442",
               "url": "https://scryfall.com/card/trk/93/automated-warfare-system?utm_source=api"
             },
             {
               "name": "Tal Shiar Operative",
-              "games": 23763,
-              "wins": 13028,
-              "winRate": 54.82472751756933,
+              "games": 24086,
+              "wins": 13200,
+              "winRate": 54.80362036037532,
               "image": "https://cards.scryfall.io/normal/front/e/b/ebe9c7bd-5528-41fd-9c51-2306086c7887.jpg?1793359459",
               "url": "https://scryfall.com/card/trk/131/tal-shiar-operative?utm_source=api"
             },
             {
               "name": "Genesis Effect",
-              "games": 22921,
-              "wins": 12279,
-              "winRate": 53.570961127350465,
+              "games": 23257,
+              "wins": 12446,
+              "winRate": 53.5150707313927,
               "image": "https://cards.scryfall.io/normal/front/f/0/f0996bab-c2e4-4483-a76e-1355c81f1577.jpg?1793361330",
               "url": "https://scryfall.com/card/trk/151/genesis-effect?utm_source=api"
             },
             {
               "name": "The Duras Sisters",
-              "games": 22539,
-              "wins": 13018,
-              "winRate": 57.75766449265717,
+              "games": 22729,
+              "wins": 13133,
+              "winRate": 57.78080865854195,
               "image": "https://cards.scryfall.io/normal/front/7/e/7eb112eb-2abf-4ba3-b9bd-b45ffa80f7eb.jpg?1792508321",
               "url": "https://scryfall.com/card/trk/235/the-duras-sisters?utm_source=api"
             }
@@ -23982,165 +23982,165 @@
         {
           "id": 24,
           "name": "Gruul",
-          "games": 59518,
+          "games": 60240,
           "topCards": [
             {
               "name": "Common Goal",
-              "games": 33723,
-              "wins": 19081,
-              "winRate": 56.58156154553272,
+              "games": 34095,
+              "wins": 19296,
+              "winRate": 56.594808622965246,
               "image": "https://cards.scryfall.io/normal/front/4/f/4fddc950-fbc5-4cf7-b694-dcd54ffccb31.jpg?1785981568",
               "url": "https://scryfall.com/card/trk/190/common-goal?utm_source=api"
             },
             {
               "name": "Savvy Profiteer",
-              "games": 32230,
-              "wins": 17737,
-              "winRate": 55.03257834315855,
+              "games": 32579,
+              "wins": 17926,
+              "winRate": 55.0231744375211,
               "image": "https://cards.scryfall.io/normal/front/8/2/8256376f-011f-4cc8-9be4-47f5121ca75e.jpg?1793359515",
               "url": "https://scryfall.com/card/trk/171/savvy-profiteer?utm_source=api"
             },
             {
               "name": "Saurian Explorer",
-              "games": 31859,
-              "wins": 17421,
-              "winRate": 54.681565648639314,
+              "games": 32301,
+              "wins": 17665,
+              "winRate": 54.68870932788459,
               "image": "https://cards.scryfall.io/normal/front/1/9/197abe5e-cde2-4b29-a10f-d6b789776bfa.jpg?1785981598",
               "url": "https://scryfall.com/card/trk/213/saurian-explorer?utm_source=api"
             },
             {
               "name": "Xindi Surveyors",
-              "games": 30456,
-              "wins": 16762,
-              "winRate": 55.036774363015496,
+              "games": 30804,
+              "wins": 16947,
+              "winRate": 55.015582391897155,
               "image": "https://cards.scryfall.io/normal/front/8/0/803608aa-ae69-45d2-ae48-f1688d2a6a0d.jpg?1786005515",
               "url": "https://scryfall.com/card/trk/225/xindi-surveyors?utm_source=api"
             },
             {
               "name": "Plasma Cascade",
-              "games": 30334,
-              "wins": 16950,
-              "winRate": 55.877892793564975,
+              "games": 30647,
+              "wins": 17125,
+              "winRate": 55.878226253793194,
               "image": "https://cards.scryfall.io/normal/front/3/c/3c786a2f-3de4-4b24-a3a0-15b1f2a07324.jpg?1785981557",
               "url": "https://scryfall.com/card/trk/164/plasma-cascade?utm_source=api"
             },
             {
               "name": "Planetary Bombardment",
-              "games": 30082,
-              "wins": 16737,
-              "winRate": 55.637923010438136,
+              "games": 30430,
+              "wins": 16932,
+              "winRate": 55.642458100558656,
               "image": "https://cards.scryfall.io/normal/front/4/d/4d9c39ce-f598-48d1-afa0-22f9513f1483.jpg?1793013596",
               "url": "https://scryfall.com/card/trk/162/planetary-bombardment?utm_source=api"
             },
             {
               "name": "Astute Terraformer",
-              "games": 29975,
-              "wins": 16493,
-              "winRate": 55.02251876563803,
+              "games": 30328,
+              "wins": 16686,
+              "winRate": 55.018464785017144,
               "image": "https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793361354",
               "url": "https://scryfall.com/card/trk/184/astute-terraformer?utm_source=api"
             },
             {
               "name": "Temporal Conqueror",
-              "games": 28966,
-              "wins": 16101,
-              "winRate": 55.58585928329766,
+              "games": 29324,
+              "wins": 16310,
+              "winRate": 55.61996999045151,
               "image": "https://cards.scryfall.io/normal/front/b/0/b0bb51a7-1ae2-45d0-8be9-5454a3c8f751.jpg?1793361377",
               "url": "https://scryfall.com/card/trk/219/temporal-conqueror?utm_source=api"
             },
             {
               "name": "Xenobotanist",
-              "games": 28337,
-              "wins": 15778,
-              "winRate": 55.67985319546882,
+              "games": 28643,
+              "wins": 15939,
+              "winRate": 55.64710400446881,
               "image": "https://cards.scryfall.io/normal/front/2/0/20a97cda-42b2-44f1-8e77-f64dd1c98f6f.jpg?1785981613",
               "url": "https://scryfall.com/card/trk/224/xenobotanist?utm_source=api"
             },
             {
               "name": "Planetary Patrol",
-              "games": 28052,
-              "wins": 15681,
-              "winRate": 55.89975759304149,
+              "games": 28415,
+              "wins": 15879,
+              "winRate": 55.882456449058594,
               "image": "https://cards.scryfall.io/normal/front/1/6/163f5474-138d-4b47-a6f5-b1a0974e56a4.jpg?1785981552",
               "url": "https://scryfall.com/card/trk/163/planetary-patrol?utm_source=api"
             },
             {
               "name": "Moopsy",
-              "games": 27552,
-              "wins": 15196,
-              "winRate": 55.15389082462253,
+              "games": 27850,
+              "wins": 15368,
+              "winRate": 55.18132854578097,
               "image": "https://cards.scryfall.io/normal/front/d/f/dfbaf597-6be2-4aa0-88ae-cc4c94878add.jpg?1785981590",
               "url": "https://scryfall.com/card/trk/207/moopsy?utm_source=api"
             },
             {
               "name": "Genesis Effect",
-              "games": 27387,
-              "wins": 15065,
-              "winRate": 55.007850439989774,
+              "games": 27711,
+              "wins": 15237,
+              "winRate": 54.98538486521598,
               "image": "https://cards.scryfall.io/normal/front/f/0/f0996bab-c2e4-4483-a76e-1355c81f1577.jpg?1793361330",
               "url": "https://scryfall.com/card/trk/151/genesis-effect?utm_source=api"
             },
             {
               "name": "Cold-Blooded Crew",
-              "games": 26691,
-              "wins": 14585,
-              "winRate": 54.64388745269941,
+              "games": 27024,
+              "wins": 14765,
+              "winRate": 54.636619301361755,
               "image": "https://cards.scryfall.io/normal/front/4/f/4f2d1830-baea-4735-b029-cb8c0b538d83.jpg?1785981563",
               "url": "https://scryfall.com/card/trk/189/cold-blooded-crew?utm_source=api"
             },
             {
               "name": "Dominion Assault Force",
-              "games": 25456,
-              "wins": 14218,
-              "winRate": 55.85323695788812,
+              "games": 25768,
+              "wins": 14388,
+              "winRate": 55.836696678050295,
               "image": "https://cards.scryfall.io/normal/front/2/8/28a55f63-1cbd-4362-a192-e42a06f44686.jpg?1793363014",
               "url": "https://scryfall.com/card/trk/194/dominion-assault-force?utm_source=api"
             },
             {
               "name": "Dal R'El, Augment Orphan",
-              "games": 24735,
-              "wins": 13942,
-              "winRate": 56.36547402466141,
+              "games": 24996,
+              "wins": 14078,
+              "winRate": 56.32101136181789,
               "image": "https://cards.scryfall.io/normal/front/0/d/0da52d3a-dd83-4662-8e6d-3f4d4d389c3d.jpg?1792508298",
               "url": "https://scryfall.com/card/trk/231/dal-rel-augment-orphan?utm_source=api"
             },
             {
               "name": "Orion",
-              "games": 24337,
-              "wins": 13632,
-              "winRate": 56.0134774212105,
+              "games": 24666,
+              "wins": 13816,
+              "winRate": 56.01232465742317,
               "image": "https://cards.scryfall.io/normal/front/d/e/dec37ff4-d6e9-4b87-865b-125b17162465.jpg?1792632952",
               "url": "https://scryfall.com/card/trk/288/orion?utm_source=api"
             },
             {
               "name": "Cantankerous Captain",
-              "games": 24145,
-              "wins": 13625,
-              "winRate": 56.42990267136053,
+              "games": 24445,
+              "wins": 13797,
+              "winRate": 56.440989977500514,
               "image": "https://cards.scryfall.io/normal/front/2/c/2c053ec5-d1ea-4526-8a0d-e4dfafb8ecdf.jpg?1786005671",
               "url": "https://scryfall.com/card/trk/141/cantankerous-captain?utm_source=api"
             },
             {
               "name": "Boarding Action",
-              "games": 22426,
-              "wins": 12441,
-              "winRate": 55.47578703290823,
+              "games": 22682,
+              "wins": 12573,
+              "winRate": 55.43161978661494,
               "image": "https://cards.scryfall.io/normal/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg?1793361310",
               "url": "https://scryfall.com/card/trk/139/boarding-action?utm_source=api"
             },
             {
               "name": "Silicate Surveyor",
-              "games": 21906,
-              "wins": 12343,
-              "winRate": 56.34529352688761,
+              "games": 22186,
+              "wins": 12499,
+              "winRate": 56.337329847651674,
               "image": "https://cards.scryfall.io/normal/front/6/3/6359ab5d-4151-4a0c-af13-d59c1b381bb0.jpg?1786005521",
               "url": "https://scryfall.com/card/trk/172/silicate-surveyor?utm_source=api"
             },
             {
               "name": "Horta",
-              "games": 20130,
-              "wins": 10982,
-              "winRate": 54.555389965226034,
+              "games": 20418,
+              "wins": 11130,
+              "winRate": 54.510725830149866,
               "image": "https://cards.scryfall.io/normal/front/a/b/abf44662-62ad-47fb-9cfe-6bed47133de5.jpg?1785981533",
               "url": "https://scryfall.com/card/trk/152/horta?utm_source=api"
             }
@@ -24149,165 +24149,165 @@
         {
           "id": 5,
           "name": "Orzhov",
-          "games": 52590,
+          "games": 53102,
           "topCards": [
             {
               "name": "Assault Drone",
-              "games": 33423,
-              "wins": 17640,
-              "winRate": 52.77802710708195,
+              "games": 33769,
+              "wins": 17828,
+              "winRate": 52.79398264680624,
               "image": "https://cards.scryfall.io/normal/front/5/c/5ca2da7a-afbf-4b32-8ff6-ae899b9f70ad.jpg?1785981435",
               "url": "https://scryfall.com/card/trk/92/assault-drone?utm_source=api"
             },
             {
               "name": "Tenacious Drone",
-              "games": 32018,
-              "wins": 16858,
-              "winRate": 52.651633456180896,
+              "games": 32378,
+              "wins": 17055,
+              "winRate": 52.674655630366296,
               "image": "https://cards.scryfall.io/normal/front/2/0/206ae042-09af-4fc1-8441-69cecdd087de.jpg?1793359485",
               "url": "https://scryfall.com/card/trk/133/tenacious-drone?utm_source=api"
             },
             {
               "name": "Automated Warfare System",
-              "games": 29109,
-              "wins": 15123,
-              "winRate": 51.95300422549727,
+              "games": 29403,
+              "wins": 15276,
+              "winRate": 51.95388225691256,
               "image": "https://cards.scryfall.io/normal/front/3/d/3deae89b-b207-487b-9e82-1fa7fcd7854b.jpg?1785981442",
               "url": "https://scryfall.com/card/trk/93/automated-warfare-system?utm_source=api"
             },
             {
               "name": "Free Borg Revolutionaries",
-              "games": 28299,
-              "wins": 14888,
-              "winRate": 52.609632849217284,
+              "games": 28595,
+              "wins": 15044,
+              "winRate": 52.61059625808708,
               "image": "https://cards.scryfall.io/normal/front/6/7/6711e910-e5a8-4602-9559-de5374bffff2.jpg?1785981345",
               "url": "https://scryfall.com/card/trk/19/free-borg-revolutionaries?utm_source=api"
             },
             {
               "name": "Oberth-Class Starship",
-              "games": 28187,
-              "wins": 15084,
-              "winRate": 53.514031291020686,
+              "games": 28414,
+              "wins": 15205,
+              "winRate": 53.5123530653903,
               "image": "https://cards.scryfall.io/normal/front/7/e/7efe3788-ecf7-4b56-8970-bc324092941c.jpg?1793361187",
               "url": "https://scryfall.com/card/trk/26/oberth-class-starship?utm_source=api"
             },
             {
               "name": "Relentless Drednok",
-              "games": 27873,
-              "wins": 14771,
-              "winRate": 52.99393678470204,
+              "games": 28110,
+              "wins": 14887,
+              "winRate": 52.95980078263963,
               "image": "https://cards.scryfall.io/normal/front/c/e/ce538db8-373d-4554-821e-cd96e795e37a.jpg?1786005690",
               "url": "https://scryfall.com/card/trk/124/relentless-drednok?utm_source=api"
             },
             {
               "name": "Malfunctioning Holodeck",
-              "games": 27818,
-              "wins": 14774,
-              "winRate": 53.10949744769574,
+              "games": 28081,
+              "wins": 14928,
+              "winRate": 53.16049998219437,
               "image": "https://cards.scryfall.io/normal/front/0/f/0faeffee-bb07-4b9d-8cdd-e9731bbd2396.jpg?1785981349",
               "url": "https://scryfall.com/card/trk/22/malfunctioning-holodeck?utm_source=api"
             },
             {
               "name": "Vexing Drone",
-              "games": 25609,
-              "wins": 13356,
-              "winRate": 52.153539771174195,
+              "games": 25828,
+              "wins": 13476,
+              "winRate": 52.175933095864956,
               "image": "https://cards.scryfall.io/normal/front/6/f/6f4b2476-8f93-4d4e-b664-233e82fcf212.jpg?1793361221",
               "url": "https://scryfall.com/card/trk/45/vexing-drone?utm_source=api"
             },
             {
               "name": "Locutus, the One Who Speaks",
-              "games": 25442,
-              "wins": 13540,
-              "winRate": 53.21908654979954,
+              "games": 25700,
+              "wins": 13680,
+              "winRate": 53.2295719844358,
               "image": "https://cards.scryfall.io/normal/front/2/9/296f1127-14a0-42c4-9e4a-c0d929720748.jpg?1792508366",
               "url": "https://scryfall.com/card/trk/245/locutus-the-one-who-speaks?utm_source=api"
             },
             {
               "name": "Eject the Warp Core",
-              "games": 24663,
-              "wins": 12812,
-              "winRate": 51.94826257957264,
+              "games": 24926,
+              "wins": 12950,
+              "winRate": 51.95378319826687,
               "image": "https://cards.scryfall.io/normal/front/0/4/04a479be-8093-4775-a5d9-8b0e1683bf12.jpg?1785981475",
               "url": "https://scryfall.com/card/trk/105/eject-the-warp-core?utm_source=api"
             },
             {
               "name": "Command Decision",
-              "games": 23131,
-              "wins": 12135,
-              "winRate": 52.46206389693485,
+              "games": 23375,
+              "wins": 12260,
+              "winRate": 52.44919786096256,
               "image": "https://cards.scryfall.io/normal/front/9/f/9f1f789b-5c08-4a4d-b3a3-4d51ad9f1a4d.jpg?1785981318",
               "url": "https://scryfall.com/card/trk/8/command-decision?utm_source=api"
             },
             {
               "name": "Rogue Artificial Intelligence",
-              "games": 22762,
-              "wins": 11704,
-              "winRate": 51.419031719532555,
+              "games": 22952,
+              "wins": 11808,
+              "winRate": 51.446497037295224,
               "image": "https://cards.scryfall.io/normal/front/e/d/edcce061-88c9-40bf-97f8-d0d3018e24dd.jpg?1785981516",
               "url": "https://scryfall.com/card/trk/126/rogue-artificial-intelligence?utm_source=api"
             },
             {
               "name": "He's Dead, Jim",
-              "games": 21821,
-              "wins": 11410,
-              "winRate": 52.28907932725356,
+              "games": 22074,
+              "wins": 11551,
+              "winRate": 52.328531303796325,
               "image": "https://cards.scryfall.io/normal/front/2/c/2c309b0d-94b4-405e-be6c-18b407323e51.jpg?1785981492",
               "url": "https://scryfall.com/card/trk/114/hes-dead-jim?utm_source=api"
             },
             {
               "name": "Pattern Buffer Preservation",
-              "games": 20740,
-              "wins": 10831,
-              "winRate": 52.22275795564127,
+              "games": 20946,
+              "wins": 10941,
+              "winRate": 52.234316814666286,
               "image": "https://cards.scryfall.io/normal/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg?1793361304",
               "url": "https://scryfall.com/card/trk/123/pattern-buffer-preservation?utm_source=api"
             },
             {
               "name": "Cardassia Prime",
-              "games": 19577,
-              "wins": 10238,
-              "winRate": 52.296061705062066,
+              "games": 19771,
+              "wins": 10336,
+              "winRate": 52.27858985382631,
               "image": "https://cards.scryfall.io/normal/front/d/6/d634424f-9148-46a5-95e3-4965a9226bb4.jpg?1792632933",
               "url": "https://scryfall.com/card/trk/280/cardassia-prime?utm_source=api"
             },
             {
               "name": "Emergency Medical Hologram",
-              "games": 18553,
-              "wins": 9704,
-              "winRate": 52.304209561795936,
+              "games": 18777,
+              "wins": 9828,
+              "winRate": 52.34062949352932,
               "image": "https://cards.scryfall.io/normal/front/d/d/dda6f965-cbdf-4dbc-b0b1-00c27e32f5f2.jpg?1786005719",
               "url": "https://scryfall.com/card/trk/15/emergency-medical-hologram?utm_source=api"
             },
             {
-              "name": "Shields Up!",
-              "games": 18045,
-              "wins": 9222,
-              "winRate": 51.10556940980881,
-              "image": "https://cards.scryfall.io/normal/front/0/b/0b60c9af-8ea9-491d-a4a4-226a2143e7f3.jpg?1785981369",
-              "url": "https://scryfall.com/card/trk/35/shields-up!?utm_source=api"
-            },
-            {
               "name": "Hive Mind Coprocessor",
-              "games": 18035,
-              "wins": 9299,
-              "winRate": 51.56085389520377,
+              "games": 18252,
+              "wins": 9407,
+              "winRate": 51.539557308788076,
               "image": "https://cards.scryfall.io/normal/front/a/4/a4734c59-ff41-47ac-bbb4-c8c3bf052fe6.jpg?1785981497",
               "url": "https://scryfall.com/card/trk/115/hive-mind-coprocessor?utm_source=api"
             },
             {
+              "name": "Shields Up!",
+              "games": 18232,
+              "wins": 9318,
+              "winRate": 51.10794207985959,
+              "image": "https://cards.scryfall.io/normal/front/0/b/0b60c9af-8ea9-491d-a4a4-226a2143e7f3.jpg?1785981369",
+              "url": "https://scryfall.com/card/trk/35/shields-up!?utm_source=api"
+            },
+            {
               "name": "Collective Drone",
-              "games": 17894,
-              "wins": 9294,
-              "winRate": 51.9391974963675,
+              "games": 18069,
+              "wins": 9379,
+              "winRate": 51.90658033095357,
               "image": "https://cards.scryfall.io/normal/front/6/5/65b74daa-4606-4118-9752-b0dcd7a3f486.jpg?1785981469",
               "url": "https://scryfall.com/card/trk/99/collective-drone?utm_source=api"
             },
             {
               "name": "Fugitive Listener",
-              "games": 17831,
-              "wins": 9263,
-              "winRate": 51.9488531209691,
+              "games": 18017,
+              "wins": 9371,
+              "winRate": 52.01198867736027,
               "image": "https://cards.scryfall.io/normal/front/b/d/bd04c738-b4e3-481e-9a68-d257524bf40e.jpg?1793361283",
               "url": "https://scryfall.com/card/trk/107/fugitive-listener?utm_source=api"
             }
@@ -24316,165 +24316,165 @@
         {
           "id": 20,
           "name": "Golgari",
-          "games": 39778,
+          "games": 40221,
           "topCards": [
             {
               "name": "Temporal Conqueror",
-              "games": 23582,
-              "wins": 13073,
-              "winRate": 55.43634975829022,
+              "games": 23845,
+              "wins": 13216,
+              "winRate": 55.424617320192915,
               "image": "https://cards.scryfall.io/normal/front/b/0/b0bb51a7-1ae2-45d0-8be9-5454a3c8f751.jpg?1793361377",
               "url": "https://scryfall.com/card/trk/219/temporal-conqueror?utm_source=api"
             },
             {
               "name": "Common Goal",
-              "games": 22444,
-              "wins": 12532,
-              "winRate": 55.83674924255926,
+              "games": 22659,
+              "wins": 12647,
+              "winRate": 55.81446665784015,
               "image": "https://cards.scryfall.io/normal/front/4/f/4fddc950-fbc5-4cf7-b694-dcd54ffccb31.jpg?1785981568",
               "url": "https://scryfall.com/card/trk/190/common-goal?utm_source=api"
             },
             {
               "name": "Pattern Buffer Preservation",
-              "games": 21873,
-              "wins": 12047,
-              "winRate": 55.077035614684775,
+              "games": 22107,
+              "wins": 12179,
+              "winRate": 55.09114760030759,
               "image": "https://cards.scryfall.io/normal/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg?1793361304",
               "url": "https://scryfall.com/card/trk/123/pattern-buffer-preservation?utm_source=api"
             },
             {
               "name": "Fugitive Listener",
-              "games": 20515,
-              "wins": 11370,
-              "winRate": 55.422861320984644,
+              "games": 20729,
+              "wins": 11481,
+              "winRate": 55.38617395918761,
               "image": "https://cards.scryfall.io/normal/front/b/d/bd04c738-b4e3-481e-9a68-d257524bf40e.jpg?1793361283",
               "url": "https://scryfall.com/card/trk/107/fugitive-listener?utm_source=api"
             },
             {
               "name": "Eject the Warp Core",
-              "games": 20479,
-              "wins": 11323,
-              "winRate": 55.29078568289467,
+              "games": 20724,
+              "wins": 11451,
+              "winRate": 55.254777070063696,
               "image": "https://cards.scryfall.io/normal/front/0/4/04a479be-8093-4775-a5d9-8b0e1683bf12.jpg?1785981475",
               "url": "https://scryfall.com/card/trk/105/eject-the-warp-core?utm_source=api"
             },
             {
               "name": "Moopsy",
-              "games": 20106,
-              "wins": 11105,
-              "winRate": 55.23226897443549,
+              "games": 20288,
+              "wins": 11198,
+              "winRate": 55.19518927444795,
               "image": "https://cards.scryfall.io/normal/front/d/f/dfbaf597-6be2-4aa0-88ae-cc4c94878add.jpg?1785981590",
               "url": "https://scryfall.com/card/trk/207/moopsy?utm_source=api"
             },
             {
               "name": "Xenobotanist",
-              "games": 19869,
-              "wins": 10982,
-              "winRate": 55.27203180834466,
+              "games": 20121,
+              "wins": 11131,
+              "winRate": 55.32031211172407,
               "image": "https://cards.scryfall.io/normal/front/2/0/20a97cda-42b2-44f1-8e77-f64dd1c98f6f.jpg?1785981613",
               "url": "https://scryfall.com/card/trk/224/xenobotanist?utm_source=api"
             },
             {
               "name": "He's Dead, Jim",
-              "games": 19451,
-              "wins": 10773,
-              "winRate": 55.38532723253303,
+              "games": 19687,
+              "wins": 10899,
+              "winRate": 55.361406003962,
               "image": "https://cards.scryfall.io/normal/front/2/c/2c309b0d-94b4-405e-be6c-18b407323e51.jpg?1785981492",
               "url": "https://scryfall.com/card/trk/114/hes-dead-jim?utm_source=api"
             },
             {
               "name": "Dominion Assault Force",
-              "games": 18938,
-              "wins": 10438,
-              "winRate": 55.11669658886894,
+              "games": 19182,
+              "wins": 10568,
+              "winRate": 55.093316651027,
               "image": "https://cards.scryfall.io/normal/front/2/8/28a55f63-1cbd-4362-a192-e42a06f44686.jpg?1793363014",
               "url": "https://scryfall.com/card/trk/194/dominion-assault-force?utm_source=api"
             },
             {
               "name": "Cold-Blooded Crew",
-              "games": 18863,
-              "wins": 10337,
-              "winRate": 54.80040290515824,
+              "games": 19127,
+              "wins": 10477,
+              "winRate": 54.775971140272915,
               "image": "https://cards.scryfall.io/normal/front/4/f/4f2d1830-baea-4735-b029-cb8c0b538d83.jpg?1785981563",
               "url": "https://scryfall.com/card/trk/189/cold-blooded-crew?utm_source=api"
             },
             {
               "name": "Astute Terraformer",
-              "games": 18699,
-              "wins": 10229,
-              "winRate": 54.70346007807904,
+              "games": 18914,
+              "wins": 10343,
+              "winRate": 54.6843607909485,
               "image": "https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793361354",
               "url": "https://scryfall.com/card/trk/184/astute-terraformer?utm_source=api"
             },
             {
               "name": "Vash, Freelance Archaeologist",
-              "games": 18563,
-              "wins": 10267,
-              "winRate": 55.30894790712708,
+              "games": 18743,
+              "wins": 10362,
+              "winRate": 55.28463959878355,
               "image": "https://cards.scryfall.io/normal/front/d/1/d1f51765-f336-4ca2-a0f5-e42dc352c0fa.jpg?1792508403",
               "url": "https://scryfall.com/card/trk/255/vash-freelance-archaeologist?utm_source=api"
             },
             {
               "name": "Photosynthetic Physician",
-              "games": 18332,
-              "wins": 10066,
-              "winRate": 54.909447959851626,
+              "games": 18559,
+              "wins": 10182,
+              "winRate": 54.86286976669002,
               "image": "https://cards.scryfall.io/normal/front/8/8/88b87ddb-fbf8-4e6e-9895-1b30ae5ad63a.jpg?1793361367",
               "url": "https://scryfall.com/card/trk/210/photosynthetic-physician?utm_source=api"
             },
             {
               "name": "Ferenginar",
-              "games": 16815,
-              "wins": 9292,
-              "winRate": 55.260184359203095,
+              "games": 17002,
+              "wins": 9399,
+              "winRate": 55.281731560992824,
               "image": "https://cards.scryfall.io/normal/front/1/7/17fab75f-7ff9-4c50-a6f7-03a85cd275bf.jpg?1792632949",
               "url": "https://scryfall.com/card/trk/283/ferenginar?utm_source=api"
             },
             {
               "name": "Saurian Explorer",
-              "games": 15992,
-              "wins": 8586,
-              "winRate": 53.68934467233617,
+              "games": 16145,
+              "wins": 8658,
+              "winRate": 53.62650975534221,
               "image": "https://cards.scryfall.io/normal/front/1/9/197abe5e-cde2-4b29-a10f-d6b789776bfa.jpg?1785981598",
               "url": "https://scryfall.com/card/trk/213/saurian-explorer?utm_source=api"
             },
             {
               "name": "Rogue Artificial Intelligence",
-              "games": 15372,
-              "wins": 8334,
-              "winRate": 54.21545667447307,
+              "games": 15584,
+              "wins": 8444,
+              "winRate": 54.18377823408624,
               "image": "https://cards.scryfall.io/normal/front/e/d/edcce061-88c9-40bf-97f8-d0d3018e24dd.jpg?1785981516",
               "url": "https://scryfall.com/card/trk/126/rogue-artificial-intelligence?utm_source=api"
             },
             {
               "name": "Relentless Drednok",
-              "games": 15343,
-              "wins": 8260,
-              "winRate": 53.835625366616696,
+              "games": 15463,
+              "wins": 8319,
+              "winRate": 53.79939209726444,
               "image": "https://cards.scryfall.io/normal/front/c/e/ce538db8-373d-4554-821e-cd96e795e37a.jpg?1786005690",
               "url": "https://scryfall.com/card/trk/124/relentless-drednok?utm_source=api"
             },
             {
               "name": "Stray from History",
-              "games": 14449,
-              "wins": 7841,
-              "winRate": 54.266731261679006,
+              "games": 14609,
+              "wins": 7930,
+              "winRate": 54.28160722842084,
               "image": "https://cards.scryfall.io/normal/front/a/a/aac57a7f-a28b-486a-8d85-c620702a9cc0.jpg?1793359454",
               "url": "https://scryfall.com/card/trk/130/stray-from-history?utm_source=api"
             },
             {
               "name": "Tenacious Drone",
-              "games": 14076,
-              "wins": 7540,
-              "winRate": 53.56635407786303,
+              "games": 14180,
+              "wins": 7579,
+              "winRate": 53.44851904090268,
               "image": "https://cards.scryfall.io/normal/front/2/0/206ae042-09af-4fc1-8441-69cecdd087de.jpg?1793359485",
               "url": "https://scryfall.com/card/trk/133/tenacious-drone?utm_source=api"
             },
             {
               "name": "Xindi Surveyors",
-              "games": 13615,
-              "wins": 7308,
-              "winRate": 53.67609254498715,
+              "games": 13771,
+              "wins": 7378,
+              "winRate": 53.57635611066735,
               "image": "https://cards.scryfall.io/normal/front/8/0/803608aa-ae69-45d2-ae48-f1688d2a6a0d.jpg?1786005515",
               "url": "https://scryfall.com/card/trk/225/xindi-surveyors?utm_source=api"
             }
@@ -24483,165 +24483,165 @@
         {
           "id": 18,
           "name": "Simic",
-          "games": 33648,
+          "games": 33998,
           "topCards": [
             {
               "name": "Interstellar Effigy",
-              "games": 19430,
-              "wins": 10766,
-              "winRate": 55.409161091096244,
+              "games": 19639,
+              "wins": 10882,
+              "winRate": 55.410153266459595,
               "image": "https://cards.scryfall.io/normal/front/4/b/4b7d505f-2a6b-4525-87c7-19e06d49c9df.jpg?1793361241",
               "url": "https://scryfall.com/card/trk/66/interstellar-effigy?utm_source=api"
             },
             {
               "name": "Xenobotanist",
-              "games": 18553,
-              "wins": 10306,
-              "winRate": 55.548967821915596,
+              "games": 18748,
+              "wins": 10424,
+              "winRate": 55.60059739705569,
               "image": "https://cards.scryfall.io/normal/front/2/0/20a97cda-42b2-44f1-8e77-f64dd1c98f6f.jpg?1785981613",
               "url": "https://scryfall.com/card/trk/224/xenobotanist?utm_source=api"
             },
             {
               "name": "Astute Terraformer",
-              "games": 18293,
-              "wins": 10082,
-              "winRate": 55.11397802438091,
+              "games": 18521,
+              "wins": 10196,
+              "winRate": 55.05102316289617,
               "image": "https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793361354",
               "url": "https://scryfall.com/card/trk/184/astute-terraformer?utm_source=api"
             },
             {
               "name": "Common Goal",
-              "games": 18183,
-              "wins": 10047,
-              "winRate": 55.254908430951986,
+              "games": 18369,
+              "wins": 10139,
+              "winRate": 55.19625455931188,
               "image": "https://cards.scryfall.io/normal/front/4/f/4fddc950-fbc5-4cf7-b694-dcd54ffccb31.jpg?1785981568",
               "url": "https://scryfall.com/card/trk/190/common-goal?utm_source=api"
             },
             {
               "name": "Marooned",
-              "games": 17494,
-              "wins": 9353,
-              "winRate": 53.46404481536527,
+              "games": 17656,
+              "wins": 9425,
+              "winRate": 53.381286814680564,
               "image": "https://cards.scryfall.io/normal/front/0/8/0820a78e-e392-423c-9d62-ddfda5cb3f03.jpg?1793716333",
               "url": "https://scryfall.com/card/trk/72/marooned?utm_source=api"
             },
             {
               "name": "Make It So",
-              "games": 17401,
-              "wins": 9441,
-              "winRate": 54.25550255732429,
+              "games": 17571,
+              "wins": 9531,
+              "winRate": 54.24278640942462,
               "image": "https://cards.scryfall.io/normal/front/7/1/7149df19-4833-47ca-8add-b897f55b930c.jpg?1793013541",
               "url": "https://scryfall.com/card/trk/71/make-it-so?utm_source=api"
             },
             {
               "name": "Temporal Conqueror",
-              "games": 16718,
-              "wins": 9325,
-              "winRate": 55.778203134346214,
+              "games": 16883,
+              "wins": 9424,
+              "winRate": 55.81946336551561,
               "image": "https://cards.scryfall.io/normal/front/b/0/b0bb51a7-1ae2-45d0-8be9-5454a3c8f751.jpg?1793361377",
               "url": "https://scryfall.com/card/trk/219/temporal-conqueror?utm_source=api"
             },
             {
               "name": "Earth, Sector 001",
-              "games": 16675,
-              "wins": 9238,
-              "winRate": 55.400299850074965,
+              "games": 16843,
+              "wins": 9334,
+              "winRate": 55.41768093570029,
               "image": "https://cards.scryfall.io/normal/front/5/2/5278d354-97c4-4c21-a902-2f9252b151eb.jpg?1792632943",
               "url": "https://scryfall.com/card/trk/281/earth-sector-001?utm_source=api"
             },
             {
               "name": "Guidance Failure",
-              "games": 15858,
-              "wins": 8668,
-              "winRate": 54.66010846260563,
+              "games": 16024,
+              "wins": 8759,
+              "winRate": 54.66175736395407,
               "image": "https://cards.scryfall.io/normal/front/8/6/86b790e6-3c99-4a95-8327-eb90ed9380f2.jpg?1785981409",
               "url": "https://scryfall.com/card/trk/60/guidance-failure?utm_source=api"
             },
             {
               "name": "Moopsy",
-              "games": 15147,
-              "wins": 8363,
-              "winRate": 55.21225325146894,
+              "games": 15306,
+              "wins": 8452,
+              "winRate": 55.22017509473409,
               "image": "https://cards.scryfall.io/normal/front/d/f/dfbaf597-6be2-4aa0-88ae-cc4c94878add.jpg?1785981590",
               "url": "https://scryfall.com/card/trk/207/moopsy?utm_source=api"
             },
             {
               "name": "Consider the Prime Directive",
-              "games": 14598,
-              "wins": 7853,
-              "winRate": 53.79504041649541,
+              "games": 14794,
+              "wins": 7964,
+              "winRate": 53.832634851967015,
               "image": "https://cards.scryfall.io/normal/front/4/e/4e8f75b8-cca7-4ed3-90db-bcac02e74611.jpg?1784036751",
               "url": "https://scryfall.com/card/trk/51/consider-the-prime-directive?utm_source=api"
             },
             {
               "name": "The Traveler",
-              "games": 14205,
-              "wins": 7936,
-              "winRate": 55.867652235128475,
+              "games": 14366,
+              "wins": 8020,
+              "winRate": 55.826256438813864,
               "image": "https://cards.scryfall.io/normal/front/1/7/171932ba-26da-48e9-b8a2-c71aafe5c6a6.jpg?1792508396",
               "url": "https://scryfall.com/card/trk/254/the-traveler?utm_source=api"
             },
             {
-              "name": "Cold-Blooded Crew",
-              "games": 13766,
-              "wins": 7468,
-              "winRate": 54.249600464913556,
-              "image": "https://cards.scryfall.io/normal/front/4/f/4f2d1830-baea-4735-b029-cb8c0b538d83.jpg?1785981563",
-              "url": "https://scryfall.com/card/trk/189/cold-blooded-crew?utm_source=api"
-            },
-            {
               "name": "Humpback Whales",
-              "games": 13747,
-              "wins": 7250,
-              "winRate": 52.73877937004438,
+              "games": 13907,
+              "wins": 7320,
+              "winRate": 52.635363486014235,
               "image": "https://cards.scryfall.io/normal/front/6/0/605263f0-08b6-4cc7-aba7-eb49850f8832.jpg?1785981416",
               "url": "https://scryfall.com/card/trk/65/humpback-whales?utm_source=api"
             },
             {
+              "name": "Cold-Blooded Crew",
+              "games": 13906,
+              "wins": 7530,
+              "winRate": 54.149288077089025,
+              "image": "https://cards.scryfall.io/normal/front/4/f/4f2d1830-baea-4735-b029-cb8c0b538d83.jpg?1785981563",
+              "url": "https://scryfall.com/card/trk/189/cold-blooded-crew?utm_source=api"
+            },
+            {
               "name": "Saurian Explorer",
-              "games": 12793,
-              "wins": 6759,
-              "winRate": 52.83358086453529,
+              "games": 12925,
+              "wins": 6829,
+              "winRate": 52.83558994197292,
               "image": "https://cards.scryfall.io/normal/front/1/9/197abe5e-cde2-4b29-a10f-d6b789776bfa.jpg?1785981598",
               "url": "https://scryfall.com/card/trk/213/saurian-explorer?utm_source=api"
             },
             {
               "name": "Open Communications",
-              "games": 12740,
-              "wins": 6829,
-              "winRate": 53.602825745682885,
+              "games": 12879,
+              "wins": 6905,
+              "winRate": 53.61441105675907,
               "image": "https://cards.scryfall.io/normal/front/8/e/8eeec269-13f0-4923-9f13-e995acd73e00.jpg?1786396013",
               "url": "https://scryfall.com/card/trk/76/open-communications?utm_source=api"
             },
             {
               "name": "Unexplored Territory",
-              "games": 12298,
-              "wins": 6825,
-              "winRate": 55.496828752642706,
+              "games": 12393,
+              "wins": 6883,
+              "winRate": 55.53941741305576,
               "image": "https://cards.scryfall.io/normal/front/c/a/ca1e60f1-11a9-4bb8-9f6e-5b652b49c517.jpg?1793361459",
               "url": "https://scryfall.com/card/trk/303/unexplored-territory?utm_source=api"
             },
             {
               "name": "Cloak and Phaser",
-              "games": 11890,
-              "wins": 6715,
-              "winRate": 56.476030277544155,
+              "games": 12034,
+              "wins": 6795,
+              "winRate": 56.46501578859897,
               "image": "https://cards.scryfall.io/normal/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986",
               "url": "https://scryfall.com/card/trk/49/cloak-and-phaser?utm_source=api"
             },
             {
               "name": "Xindi Surveyors",
-              "games": 11293,
-              "wins": 6105,
-              "winRate": 54.06003719118038,
+              "games": 11410,
+              "wins": 6170,
+              "winRate": 54.07537248028046,
               "image": "https://cards.scryfall.io/normal/front/8/0/803608aa-ae69-45d2-ae48-f1688d2a6a0d.jpg?1786005515",
               "url": "https://scryfall.com/card/trk/225/xindi-surveyors?utm_source=api"
             },
             {
               "name": "Ensign Pavel Chekov",
-              "games": 10544,
-              "wins": 5840,
-              "winRate": 55.386949924127464,
+              "games": 10670,
+              "wins": 5910,
+              "winRate": 55.38894095595126,
               "image": "https://cards.scryfall.io/normal/front/a/4/a441c12e-1a2f-4b04-83dd-407bf6040efe.jpg?1792753698",
               "url": "https://scryfall.com/card/trk/57/ensign-pavel-chekov?utm_source=api"
             }
@@ -24650,5 +24650,5 @@
       ]
     }
   },
-  "generatedAt": "2026-12-15T14:24:09.604Z"
+  "generatedAt": "2026-12-16T08:48:55.000Z"
 }
