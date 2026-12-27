@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-26T22:23:15.472Z",
+  "generatedAt": "2026-12-27T06:29:23.194Z",
   "drafts": {
     "https://draftsim.com/mtg-trk-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/star-trek/tier-list",
-      "updatedAt": "2026-12-26T21:13:49.000Z",
+      "updatedAt": "2026-12-27T05:32:01.000Z",
       "archetypes": [
         {
           "id": 12,
           "name": "Rakdos",
           "popularity": 12.4,
-          "games": 84126,
-          "wins": 46650
+          "games": 84513,
+          "wins": 46871
         },
         {
           "id": 24,
           "name": "Gruul",
           "popularity": 11.1,
-          "games": 74828,
-          "wins": 41044
+          "games": 75153,
+          "wins": 41238
         },
         {
           "id": 5,
           "name": "Orzhov",
           "popularity": 9.6,
-          "games": 62852,
-          "wins": 32914
+          "games": 63120,
+          "wins": 33060
         },
         {
           "id": 20,
           "name": "Golgari",
           "popularity": 7.5,
-          "games": 50579,
-          "wins": 27662
+          "games": 50779,
+          "wins": 27769
         },
         {
           "id": 18,
           "name": "Simic",
           "popularity": 6.6,
-          "games": 44134,
-          "wins": 23971
+          "games": 44338,
+          "wins": 24084
         }
       ]
     },
     "https://draftsim.com/mtg-fra-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/reality-fracture/tier-list",
-      "updatedAt": "2026-12-26T19:03:25.000Z",
+      "updatedAt": "2026-12-27T04:00:38.000Z",
       "archetypes": [
         {
           "id": 3,
@@ -85,7 +85,7 @@
     },
     "https://draftsim.com/mtg-hob-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/the-hobbit/tier-list",
-      "updatedAt": "2026-12-26T16:50:32.000Z",
+      "updatedAt": "2026-12-27T04:16:37.000Z",
       "archetypes": [
         {
           "id": 12,
@@ -126,7 +126,7 @@
     },
     "https://draftsim.com/mtg-msh-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/marvel-super-heroes/tier-list",
-      "updatedAt": "2026-12-26T18:03:29.000Z",
+      "updatedAt": "2026-12-27T05:15:02.000Z",
       "archetypes": [
         {
           "id": 3,
@@ -167,7 +167,7 @@
     },
     "https://draftsim.com/mtg-sos-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/secrets-of-strixhaven/tier-list",
-      "updatedAt": "2026-12-26T19:03:59.000Z",
+      "updatedAt": "2026-12-27T00:48:19.000Z",
       "archetypes": [
         {
           "id": 9,
@@ -208,7 +208,7 @@
     },
     "https://draftsim.com/mtg-tmt-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/teenage-mutant-ninja-turtles/tier-list",
-      "updatedAt": "2026-12-26T20:27:19.000Z",
+      "updatedAt": "2026-12-27T02:06:38.000Z",
       "archetypes": [
         {
           "id": 5,
@@ -249,7 +249,7 @@
     },
     "https://draftsim.com/mtg-ecl-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/lorwyn-eclipsed/tier-list",
-      "updatedAt": "2026-12-26T20:02:40.000Z",
+      "updatedAt": "2026-12-27T05:18:09.000Z",
       "archetypes": [
         {
           "id": 20,
@@ -290,7 +290,7 @@
     },
     "https://draftsim.com/mtg-tla-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/avatar-the-last-airbender/tier-list",
-      "updatedAt": "2026-12-26T20:25:03.000Z",
+      "updatedAt": "2026-12-27T02:10:07.000Z",
       "archetypes": [
         {
           "id": 3,
@@ -331,7 +331,7 @@
     },
     "https://draftsim.com/mtg-eoe-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/edge-of-eternities/tier-list",
-      "updatedAt": "2026-12-26T18:45:47.000Z",
+      "updatedAt": "2026-12-27T00:50:05.000Z",
       "archetypes": [
         {
           "id": 5,
@@ -372,7 +372,7 @@
     },
     "https://draftsim.com/mtg-fin-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/final-fantasy/tier-list",
-      "updatedAt": "2026-12-26T18:15:55.000Z",
+      "updatedAt": "2026-12-27T05:46:46.000Z",
       "archetypes": [
         {
           "id": 10,
@@ -413,7 +413,7 @@
     },
     "https://draftsim.com/mtg-tdm-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/tarkir-dragonstorm/tier-list",
-      "updatedAt": "2026-12-26T21:08:11.000Z",
+      "updatedAt": "2026-12-27T04:30:18.000Z",
       "archetypes": [
         {
           "id": 26,
@@ -454,7 +454,7 @@
     },
     "https://draftsim.com/mtg-dft-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/aetherdrift/tier-list",
-      "updatedAt": "2026-12-26T21:30:22.000Z",
+      "updatedAt": "2026-12-27T05:05:47.000Z",
       "archetypes": [
         {
           "id": 20,
@@ -495,7 +495,7 @@
     },
     "https://draftsim.com/mtg-fdn-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/foundations/tier-list",
-      "updatedAt": "2026-12-26T19:53:07.000Z",
+      "updatedAt": "2026-12-27T01:44:53.000Z",
       "archetypes": [
         {
           "id": 3,
@@ -536,7 +536,7 @@
     },
     "https://draftsim.com/mtg-dsk-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/duskmourn-house-of-horror/tier-list",
-      "updatedAt": "2026-12-26T20:42:47.000Z",
+      "updatedAt": "2026-12-27T02:10:22.000Z",
       "archetypes": [
         {
           "id": 3,
@@ -577,7 +577,7 @@
     },
     "https://draftsim.com/mtg-blb-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/bloomburrow/tier-list",
-      "updatedAt": "2026-12-26T19:04:36.000Z",
+      "updatedAt": "2026-12-27T04:10:05.000Z",
       "archetypes": [
         {
           "id": 18,
@@ -618,7 +618,7 @@
     },
     "https://draftsim.com/mtg-mh3-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/modern-horizons-3/tier-list",
-      "updatedAt": "2026-12-26T12:42:47.000Z",
+      "updatedAt": "2026-12-27T06:03:53.000Z",
       "archetypes": [
         {
           "id": 9,
@@ -659,7 +659,7 @@
     },
     "https://draftsim.com/mtg-otj-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/outlaws-of-thunder-junction/tier-list",
-      "updatedAt": "2026-12-26T22:10:44.000Z",
+      "updatedAt": "2026-12-27T01:20:55.000Z",
       "archetypes": [
         {
           "id": 17,
@@ -700,7 +700,7 @@
     },
     "https://draftsim.com/mtg-mkm-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/murders-at-karlov-manor/tier-list",
-      "updatedAt": "2026-12-26T14:42:12.000Z",
+      "updatedAt": "2026-12-27T01:00:01.000Z",
       "archetypes": [
         {
           "id": 9,
@@ -741,7 +741,7 @@
     },
     "https://draftsim.com/mtg-lci-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/the-lost-caverns-of-ixalan/tier-list",
-      "updatedAt": "2026-12-26T21:53:25.000Z",
+      "updatedAt": "2026-12-27T06:09:05.000Z",
       "archetypes": [
         {
           "id": 10,
@@ -782,48 +782,48 @@
     },
     "https://draftsim.com/mtg-woe-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/wilds-of-eldraine/tier-list",
-      "updatedAt": "2026-12-26T20:12:19.000Z",
+      "updatedAt": "2026-12-27T03:01:22.000Z",
       "archetypes": [
         {
           "id": 12,
           "name": "Rakdos",
-          "popularity": 15.5,
-          "games": 1503,
-          "wins": 848
+          "popularity": 15.6,
+          "games": 1636,
+          "wins": 927
         },
         {
           "id": 9,
           "name": "Boros",
-          "popularity": 13.8,
-          "games": 1324,
-          "wins": 745
+          "popularity": 14,
+          "games": 1448,
+          "wins": 829
         },
         {
           "id": 20,
           "name": "Golgari",
-          "popularity": 13,
-          "games": 1191,
-          "wins": 627
+          "popularity": 12.8,
+          "games": 1259,
+          "wins": 672
         },
         {
           "id": 6,
           "name": "Dimir",
-          "popularity": 10.5,
-          "games": 930,
-          "wins": 493
+          "popularity": 10.8,
+          "games": 1028,
+          "wins": 541
         },
         {
           "id": 24,
           "name": "Gruul",
           "popularity": 7.4,
-          "games": 722,
-          "wins": 395
+          "games": 754,
+          "wins": 406
         }
       ]
     },
     "https://draftsim.com/mtg-ltr-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/the-lord-of-the-rings-tales-of-middle-earth/tier-list",
-      "updatedAt": "2026-12-26T22:03:27.000Z",
+      "updatedAt": "2026-12-27T05:15:24.000Z",
       "archetypes": [
         {
           "id": 12,
@@ -864,7 +864,7 @@
     },
     "https://draftsim.com/mtg-mom-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/march-of-the-machine/tier-list",
-      "updatedAt": "2026-12-26T21:39:55.000Z",
+      "updatedAt": "2026-12-27T01:24:00.000Z",
       "archetypes": [
         {
           "id": 6,
@@ -905,7 +905,7 @@
     },
     "https://draftsim.com/mtg-one-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/phyrexia-all-will-be-one/tier-list",
-      "updatedAt": "2026-12-26T21:14:23.000Z",
+      "updatedAt": "2026-12-27T05:43:55.000Z",
       "archetypes": [
         {
           "id": 24,
@@ -946,7 +946,7 @@
     },
     "https://draftsim.com/mtg-bro-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/the-brothers-war/tier-list",
-      "updatedAt": "2026-12-26T21:03:02.000Z",
+      "updatedAt": "2026-12-27T05:08:50.000Z",
       "archetypes": [
         {
           "id": 3,
@@ -987,7 +987,7 @@
     },
     "https://draftsim.com/mtg-dmu-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/dominaria-united/tier-list",
-      "updatedAt": "2026-12-26T21:24:30.000Z",
+      "updatedAt": "2026-12-27T01:31:19.000Z",
       "archetypes": [
         {
           "id": 5,
@@ -1028,7 +1028,7 @@
     },
     "https://draftsim.com/mtg-snc-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/streets-of-new-capenna/tier-list",
-      "updatedAt": "2026-12-26T14:25:31.000Z",
+      "updatedAt": "2026-12-27T05:13:00.000Z",
       "archetypes": [
         {
           "id": 19,
@@ -1069,7 +1069,7 @@
     },
     "https://draftsim.com/mtg-neo-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/kamigawa-neon-dynasty/tier-list",
-      "updatedAt": "2026-12-26T21:52:56.000Z",
+      "updatedAt": "2026-12-27T04:58:50.000Z",
       "archetypes": [
         {
           "id": 6,
@@ -1110,7 +1110,7 @@
     },
     "https://draftsim.com/mtg-vow-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/innistrad-crimson-vow/tier-list",
-      "updatedAt": "2026-12-26T20:09:40.000Z",
+      "updatedAt": "2026-12-27T05:48:21.000Z",
       "archetypes": [
         {
           "id": 12,
@@ -1151,7 +1151,7 @@
     },
     "https://draftsim.com/mtg-mid-limited-set-review/": {
       "sourceUrl": "https://mtga.untapped.gg/limited/draft/innistrad-midnight-hunt/tier-list",
-      "updatedAt": "2026-12-26T21:25:32.000Z",
+      "updatedAt": "2026-12-27T04:52:18.000Z",
       "archetypes": [
         {
           "id": 6,
